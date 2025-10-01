@@ -1,0 +1,100 @@
+[
+  {
+    "id": 1,
+    "title": "Acni Patch",
+    "price": 50.99,
+    "rating": 4.6,
+    "images": [
+      "productsimages/acni2.png",
+      "productsimages/acni3.png",
+      "productsimages/acni4.png",
+      "productsimages/acni5.png",
+      "productsimages/acni6.png",
+      "productsimages/acnispanch.png"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Watch Charger Cable (2 Pack)",
+    "price": 7.0,
+    "rating": 4.5,
+    "images": [
+      "productsimages/charger.png",
+      "productsimages/charger2.png",
+      "productsimages/charger3.png",
+      "productsimages/charger4.png",
+      "productsimages/charger5.png",
+      "productsimages/chargervedio.mp4"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Bit Tool Kit",
+    "price": 14.5,
+    "rating": 4.4,
+    "images": [
+      "productsimages/bittool.png",
+      "productsimages/bittool2.png"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Multi-Surface Cleaner",
+    "price": 9.99,
+    "rating": 4.3,
+    "images": [
+      "productsimages/cleaner.png",
+      "productsimages/cleaner2.png",
+      "productsimages/cleaner3.png",
+      "productsimages/cleaner4.png",
+      "productsimages/cleaner5.png",
+      "productsimages/cleaner6.png"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Chocolate Bar Set",
+    "price": 4.99,
+    "rating": 4.2,
+    "images": [
+      "productsimages/coclatebar.png",
+      "productsimages/choclate2.png",
+      "productsimages/choclatt3.png"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Child Protector",
+    "price": 5.49,
+    "rating": 4.1,
+    "images": [
+      "productsimages/childprodector.png"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Powerful Quad Processor",
+    "price": 119.0,
+    "rating": 4.5,
+    "images": [
+      "productsimages/powerfulqourprocessor.png"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Star Projector Toy",
+    "price": 24.99,
+    "rating": 4.6,
+    "images": [
+      "imges/toystarprojector.png",
+      "imges/toy2.png",
+      "imges/toy3.png",
+      "imges/toy5.png",
+      "imges/toy6.png",
+      "imges/toy7.png"
+    ]
+  }
+]
+
+
+
